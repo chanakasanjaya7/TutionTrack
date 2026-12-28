@@ -1,0 +1,40 @@
+#--------------------------------------------------------------------
+# TuitionTrack - CodeIgniter 4 Environment Configuration Template
+# Copy this file to ".env" for XAMPP / Production deployment.
+#--------------------------------------------------------------------
+
+# Set to 'production' for live hosting. Use 'development' only on local XAMPP.
+CI_ENVIRONMENT = production
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+# Set to your XAMPP URL (e.g. http://localhost/tuitiontrack/public/) or HTTPS production URL
+app.baseURL = 'http://localhost/tuitiontrack/public/'
+app.forceGlobalSecureRequests = false
+app.appTimezone = 'Asia/Colombo'
+
+#--------------------------------------------------------------------
+# DATABASE (MySQL)
+#--------------------------------------------------------------------
+database.default.hostname = localhost
+database.default.database = tuitiontrack_db
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
+
+#--------------------------------------------------------------------
+# SESSION, COOKIE & SECURITY
+#--------------------------------------------------------------------
+# Set cookie.secure = true and app.forceGlobalSecureRequests = true on HTTPS production
+cookie.secure = false
+cookie.httponly = true
+cookie.samesite = 'Lax'
+session.driver = 'CodeIgniter\Session\Handlers\FileHandler'
+session.savePath = null
+security.csrfProtection = 'session'
+security.tokenRandomize = true
+security.regenerate = false
+# encryption.key = hex2bin:...

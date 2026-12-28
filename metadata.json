@@ -1,0 +1,6 @@
+{
+  "name": "TuitionTrack - Sudarshi Institute",
+  "description": "Comprehensive Tuition Class Management System with separate secure Admin Portal, Student/Parent Dashboard, Attendance tracking, Fee management, and Campus Project Submission resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
