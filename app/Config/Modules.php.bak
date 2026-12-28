@@ -1,0 +1,38 @@
+<?php
+
+namespace Config;
+
+use CodeIgniter\Modules\Modules as BaseModules;
+
+class Modules extends BaseModules
+{
+    /**
+     * Enable or disable auto-discovery of modules globally.
+     */
+    public bool $enabled = true;
+
+    /**
+     * Discover modules inside Composer packages.
+     */
+    public bool $discoverInComposer = true;
+
+    /**
+     * Filter Composer packages scanned during auto-discovery.
+     *
+     * @var array{only?: list<string>, exclude?: list<string>}
+     */
+    public array $composerPackages = [];
+
+    /**
+     * Aliases mapped for auto-discovery.
+     *
+     * @var list<string>
+     */
+    public array $aliases = [
+        'events',
+        'filters',
+        'registrars',
+        'routes',
+        'services',
+    ];
+}
